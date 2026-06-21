@@ -1,0 +1,28 @@
+{
+  "name": "notification-service",
+  "version": "1.0.0",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "test": "jest --runInBand --forceExit"
+  },
+  "dependencies": {
+    "dotenv": "*",
+    "express": "^5.2.1",
+    "mongoose": "*"
+  },
+  "devDependencies": {
+    "@types/express": "*",
+    "@types/jest": "*",
+    "@types/mongoose": "*",
+    "@types/node": "*",
+    "@types/supertest": "*",
+    "jest": "*",
+    "supertest": "*",
+    "ts-jest": "*",
+    "ts-node-dev": "*",
+    "typescript": "*"
+  }
+}

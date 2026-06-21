@@ -1,0 +1,19 @@
+# Dependency directory
+node_modules/
+
+# Compiled outputs
+dist/
+
+# Local configuration
+.env
+
+# Logs and test assets
+*.log
+coverage/
+.jest/
+
+# Editor/System configurations
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
